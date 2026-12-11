@@ -1,0 +1,6 @@
+streamlit
+openai-whisper
+torch
+pandas
+requests
+jiwer
